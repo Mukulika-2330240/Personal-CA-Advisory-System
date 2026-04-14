@@ -1,0 +1,32 @@
+1. Software Prerequisites
+The system is built using Python, so the user needs:
+
+Python 3.x: The core programming language.
+
+Modern Web Browser: (Chrome, Firefox, or Edge) to view the interface.
+
+VS Code (Recommended): For running the code and managing files.
+
+2. Python Libraries (Dependencies)
+Since we converted the project into a website, the most critical library is Flask.
+
+Content for our prerequisites.txt file:
+
+
+Python 3.10 or higher
+Flask==3.0.0
+3. Hardware / System Prerequisites
+Based on your REQ-PERF-001 (Performance) requirement:
+
+Memory: Minimum 4GB RAM (to handle the Python interpreter and browser simultaneously).
+
+Storage: At least 50MB of free space for the project files and logs.
+
+4. How to Install (For the Evaluator)
+
+
+Open the terminal in the project folder.
+
+Run the command: pip install flask
+
+Run the application: python app.py

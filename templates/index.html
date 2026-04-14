@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal CA System</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #f4f7f6; display: flex; justify-content: center; padding: 20px; }
+        .container { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 400px; }
+        h2 { color: #2c3e50; text-align: center; }
+        input, select, button { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
+        button { background: #27ae60; color: white; border: none; cursor: pointer; font-weight: bold; }
+        .report { margin-top: 20px; padding: 15px; background: #e8f6ef; border-left: 5px solid #27ae60; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Personal CA & Advisory</h2>
+        <form method="POST">
+            <input type="number" name="income" placeholder="Annual Income (₹)" required>
+            <input type="number" name="age" placeholder="Age" required>
+            <input type="number" name="expenses" placeholder="Monthly Expenses (₹)" required>
+            <select name="risk">
+                <option value="Low">Low Risk</option>
+                <option value="Medium">Medium Risk</option>
+                <option value="High">High Risk</option>
+            </select>
+            <button type="submit">Generate Advisory Report</button>
+        </form>
+
+        {% if results %}
+        <div class="report">
+            <h3>Advisory Report</h3>
+            <p><strong>Tax Estimate:</strong> ₹{{ results.tax }}</p>
+            <p><strong>Allocation:</strong> {{ results.allocation }}</p>
+            <p><strong>Emergency Fund:</strong> ₹{{ results.efund }}</p>
+            <p><strong>Annual Savings Target:</strong> ₹{{ results.savings }}</p>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
